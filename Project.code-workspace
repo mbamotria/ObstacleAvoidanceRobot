@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "E:/CSE495A/253/Project"
+		},
+		{
+			"name": "ObstacleAvoidRobot",
+			"path": "../ObstacleAvoidRobot"
+		},
+		{
+			"name": "Ultrasonic",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
